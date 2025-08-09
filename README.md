@@ -1,6 +1,6 @@
 # 📂 File Compression Utility – Powered by Huffman Coding
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Click%20Here-brightgreen?style=for-the-badge)](https://huffman-app.herokuapp.com)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Click%20Here-brightgreen?style=for-the-badge)](https://outri-x-tasks.vercel.app)
 
 ---
 
@@ -86,5 +86,3 @@ This project shows how **Huffman Coding** can achieve major size reductions with
 
 ### Final Results
 ![Final](static/Final.png)  
-
----
